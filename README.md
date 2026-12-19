@@ -1,6 +1,6 @@
 ### Sachintha Mihiranga
 
-I focus on the quiet layers of software—catching edge cases, tightening logic, and finishing builds that stall. Currently studying ICT at the University of Sri Jayewardenepura and building clean, deterministic Java/SQL systems.
+I catch edge cases, untangle broken logic, and finish builds that stall.
 
 **Core stack:** Java · C · Microsoft SQL Server · Git
 
