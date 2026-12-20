@@ -7,7 +7,7 @@ I catch edge cases, untangle broken logic, and finish builds that stall.
 ---
 
 ### Featured work
-* **[Curo Engine](your-link-here)** — *Technical Co-Lead*  
+* **[Curo Engine](https://github.com/Tharusha5010/Curo-Engine)** — *Technical Co-Lead*  
   Core technical lead for the batch-wise inventory module across a 5-person team (Java Swing, MSSQL).
 
 ---
